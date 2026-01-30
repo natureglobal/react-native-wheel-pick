@@ -110,6 +110,8 @@ class ItemSelectedEvent extends Event<ItemSelectedEvent> {
         Class mValueClass = mValue.getClass();
         if (mValueClass == Integer.class) {
             eventData.putInt("data", (Integer) mValue);
+        } else if (mValueClass == Double.class) {
+            eventData.putDouble("data", (Double) mValue);
         } else if (mValueClass == String.class) {
             eventData.putString("data", mValue.toString());
         }
